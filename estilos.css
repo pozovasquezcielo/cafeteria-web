@@ -1,0 +1,13 @@
+:root { --cafe: #3b2418; --verde: #1f5c4a; --fondo: #f6f8f5; --miel: #f2b53c; }
+html { scroll-behavior: smooth; }
+body { background: var(--fondo); color: var(--cafe); }
+.navbar { background: var(--cafe); }
+header { background: var(--verde); color: #fff; padding: 9rem 0 5rem; }
+h1 { font-family: Georgia, serif; font-size: clamp(2.2rem, 6vw, 4rem); max-width: 14ch; }
+h2 { font-family: Georgia, serif; margin-bottom: 1.5rem; }
+section { padding-top: 5rem; scroll-margin-top: 1rem; }
+.btn-principal { background: var(--miel); color: var(--cafe); font-weight: 600; }
+.btn-principal:hover { background: #ffc956; color: var(--cafe); }
+.producto { display: flex; justify-content: space-between; border-bottom: 2px dotted var(--verde); padding: .75rem 0; }
+#formulario { max-width: 30rem; }
+footer { background: var(--cafe); color: #fff; text-align: center; padding: 1.5rem; margin-top: 5rem; }
